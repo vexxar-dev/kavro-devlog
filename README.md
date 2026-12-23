@@ -30,3 +30,9 @@ This was an automated private test, not a public multiplayer launch.
 Relay District now has lit storefronts, a marked rooftop route, and an elevated rail line. The Starter Suit has a shaped visor and layered armour, and Solo Showdown now tells you the goal up front: defeat the drone and stay inside the shrinking zone.
 
 Offline gameplay checks and the private two-client regression passed. We also rendered the new build inside a Chromium iframe as a first step toward a browser release. This is a prototype milestone, not a public launch; browser multiplayer is still in development.
+
+## Dev Update #5: Core Run (v0.8)
+
+Core Run is a new solo time trial. Pick up a power core at the lower depot and get it to the rooftop receiver in 30 seconds. Take the stairs or use the Starter Suit’s launch pad to get there.
+
+Automated tests passed for both routes, timeouts, retries, and launching Solo Showdown and Suit Riot. The build is in private testing; there’s no public release yet.
