@@ -80,3 +80,9 @@ Higher tiers get stronger abilities, from longer sprints to stronger guards and 
 Kavro’s earnable suits now have different abilities and armor shapes. Glacier has a crystal mantle and slows opponents; Echo has receiver dishes and deploys a decoy; Bastion’s tower armor retaliates after taking a hit.
 
 The hourly shop shows three Common suits, one guaranteed Rare, and one Featured suit. The Featured odds are unchanged. Automated tests checked all twelve earnable powers, five distinct offers per rotation, and loading a v0.14 save. Earned suits are playable in offline Suit Riot in this private build.
+
+## Dev Update #13: Browser Accounts and Suit Riot Duel (v0.17)
+
+The private browser build now lets players create an account, sign in, and join Suit Riot Duel. In an automated Chromium test, two signed-in clients joined the same match and saw the same launch-pad action. Signed-out clients couldn't join.
+
+Only the owner can turn on maintenance. The private test confirmed that it blocked new player joins while on and let players join again when off. The test dropped some game updates; a full browser match and itch.io compatibility haven't been verified yet. This isn't a public release.
