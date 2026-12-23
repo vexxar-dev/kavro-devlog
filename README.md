@@ -68,3 +68,9 @@ The mixed-suit private test went all five rounds, and both clients agreed on the
 Suit Riot now has two new ways to play in the private prototype. **Teams** is 5v5 with no friendly fire and one life per round. Win three rounds to take the match. **Free-for-All** is eight players with no teams and a shrinking arena. Be the last one standing. The original 1v1 Duel stays available.
 
 The private queues look for players first, then fill empty seats with bots. Automated tests filled both rosters with connected clients, and both modes also worked with one connected client and bots. Human playtesting is still ahead. This is not a public multiplayer launch.
+
+## Dev Update #11: Power Suits and the Hourly Shop (v0.14)
+
+Starter and Dash stay free. In offline Suit Riot, completing matches now earns Suit Credits. The hourly shop has five visible offers: four Common suits and a featured slot that can roll any of six rarities. There’s no real-money purchase or paid refresh.
+
+Higher tiers get stronger abilities, from longer sprints to stronger guards and a protected sideways shift. Automated checks covered all rarity boundaries, the five-offer rotation, earned powers and saving purchases after a restart. Progression is local to this private build; private online queues still use the two free suits.
