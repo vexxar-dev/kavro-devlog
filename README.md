@@ -56,3 +56,9 @@ Automated checks passed for both practice routes and a private two-client match 
 Suit Riot’s practice-match opponent and private queue bot now track faster and reposition more often. In an automated test against the same stationary, exposed player, the offline bot finished in about 6 seconds instead of 13. Solid cover still blocked shots.
 
 The controls now tell you what to do in plain language, like “Left-click to shoot.” Quick training still lets you learn either free suit without having to land every shot. Both training paths and a mixed-suit two-client match and rematch passed automated tests. This is a private build, not a public release.
+
+## Dev Update #9: Longer Suit Riot Fights (v0.12)
+
+Suit Riot fights now give players more time to react, dash, or get behind cover. In automated tests, landing every shot against an opponent with full shields and health took about 10.6 seconds from the first hit to elimination. Players and bots use the same damage and firing rate in Riot. Injured opponents still go down faster.
+
+The mixed-suit private test went all five rounds, and both clients agreed on the 3–2 result and rematch. Solo Showdown and Core Run are unchanged. This is a private playtest build, not a public release.
