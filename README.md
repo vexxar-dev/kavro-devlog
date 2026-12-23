@@ -24,3 +24,9 @@ Kavro has a cleaner mode menu and a logo that uses the green K as the first lett
 In our first private multiplayer test, two game clients joined the same duel. Both saw the same movement, launch pad, score, and rematch. The server decides hits and results so both players are playing the same match.
 
 This was an automated private test, not a public multiplayer launch.
+
+## Dev Update #4: A New Look for Relay District (v0.7)
+
+Relay District now has lit storefronts, a marked rooftop route, and an elevated rail line. The Starter Suit has a shaped visor and layered armour, and Solo Showdown now tells you the goal up front: defeat the drone and stay inside the shrinking zone.
+
+Offline gameplay checks and the private two-client regression passed. We also rendered the new build inside a Chromium iframe as a first step toward a browser release. This is a prototype milestone, not a public launch; browser multiplayer is still in development.
