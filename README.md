@@ -62,3 +62,9 @@ The controls now tell you what to do in plain language, like “Left-click to sh
 Suit Riot fights now give players more time to react, dash, or get behind cover. In automated tests, landing every shot against an opponent with full shields and health took about 10.6 seconds from the first hit to elimination. Players and bots use the same damage and firing rate in Riot. Injured opponents still go down faster.
 
 The mixed-suit private test went all five rounds, and both clients agreed on the 3–2 result and rematch. Solo Showdown and Core Run are unchanged. This is a private playtest build, not a public release.
+
+## Dev Update #10: Teams and Free-for-All (v0.13)
+
+Suit Riot now has two new ways to play in the private prototype. **Teams** is 5v5 with no friendly fire and one life per round. Win three rounds to take the match. **Free-for-All** is eight players with no teams and a shrinking arena. Be the last one standing. The original 1v1 Duel stays available.
+
+The private queues look for players first, then fill empty seats with bots. Automated tests filled both rosters with connected clients, and both modes also worked with one connected client and bots. Human playtesting is still ahead. This is not a public multiplayer launch.
