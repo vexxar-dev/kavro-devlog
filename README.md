@@ -74,3 +74,9 @@ The private queues look for players first, then fill empty seats with bots. Auto
 Starter and Dash stay free. In offline Suit Riot, completing matches now earns Suit Credits. The hourly shop has five visible offers: four Common suits and a featured slot that can roll any of six rarities. There’s no real-money purchase or paid refresh.
 
 Higher tiers get stronger abilities, from longer sprints to stronger guards and a protected sideways shift. Automated checks covered all rarity boundaries, the five-offer rotation, earned powers and saving purchases after a restart. Progression is local to this private build; private online queues still use the two free suits.
+
+## Dev Update #12: Unique Suit Powers and a Guaranteed Rare (v0.15)
+
+Kavro’s earnable suits now have different abilities and armor shapes. Glacier has a crystal mantle and slows opponents; Echo has receiver dishes and deploys a decoy; Bastion’s tower armor retaliates after taking a hit.
+
+The hourly shop shows three Common suits, one guaranteed Rare, and one Featured suit. The Featured odds are unchanged. Automated tests checked all twelve earnable powers, five distinct offers per rotation, and loading a v0.14 save. Earned suits are playable in offline Suit Riot in this private build.
