@@ -50,3 +50,9 @@ Suit Riot now gives you two suits from the start. **Starter** uses a launch pad 
 A short practice round teaches movement, aiming, firing, and each suit’s power. Hits and shield breaks now get their own visual and sound cues.
 
 Automated checks passed for both practice routes and a private two-client match with one of each suit, including a rematch. This is a private prototype, not a public release.
+
+## Dev Update #8: Tougher Riot Bots (v0.11)
+
+Suit Riot’s practice-match opponent and private queue bot now track faster and reposition more often. In an automated test against the same stationary, exposed player, the offline bot finished in about 6 seconds instead of 13. Solid cover still blocked shots.
+
+The controls now tell you what to do in plain language, like “Left-click to shoot.” Quick training still lets you learn either free suit without having to land every shot. Both training paths and a mixed-suit two-client match and rematch passed automated tests. This is a private build, not a public release.
