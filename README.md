@@ -16,3 +16,11 @@ Our game has a name: **Kavro**. The prototype now opens with the new logo and a 
 **Suit Riot** is an offline, first-to-three duel against a bot in a power suit. Both sides use shields and launch pads, and there’s no shrinking zone. **Solo Showdown** is still separate, with two possible final zones so the rooftop isn’t always the safest spot.
 
 Automated tests passed for scoring, rematches, bot launch-pad use, and switching modes. Online multiplayer isn’t in this build yet.
+
+## Dev Update #3: Two Players, One Match (v0.6)
+
+Kavro has a cleaner mode menu and a logo that uses the green K as the first letter. Solo Showdown and Suit Riot still work offline.
+
+In our first private multiplayer test, two game clients joined the same duel. Both saw the same movement, launch pad, score, and rematch. The server decides hits and results so both players are playing the same match.
+
+This was an automated private test, not a public multiplayer launch.
