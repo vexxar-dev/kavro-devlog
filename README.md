@@ -42,3 +42,11 @@ Automated tests passed for both routes, timeouts, retries, and launching Solo Sh
 Suit Riot and Core Run now have separate queues in the private prototype. They look for another player first, then start against a labeled bot if nobody joins. The bot adjusts between rounds or rematches, and a late arrival never replaces it mid-match. Solo Showdown stays solo.
 
 Two automated game clients on the same machine verified a Suit Riot result, a Core Run delivery, and rematches. Queue isolation and bot fallback also passed. Human playtesting and browser matchmaking are still ahead; this is not a public online release.
+
+## Dev Update #7: Two Free Suits (v0.10)
+
+Suit Riot now gives you two suits from the start. **Starter** uses a launch pad to reach rooftops. **Dash** trades that vertical boost for a sideways burst to get behind cover. Both have the same health and damage, with visible ability cooldowns.
+
+A short practice round teaches movement, aiming, firing, and each suit’s power. Hits and shield breaks now get their own visual and sound cues.
+
+Automated checks passed for both practice routes and a private two-client match with one of each suit, including a rematch. This is a private prototype, not a public release.
