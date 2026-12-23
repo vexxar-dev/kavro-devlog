@@ -36,3 +36,9 @@ Offline gameplay checks and the private two-client regression passed. We also re
 Core Run is a new solo time trial. Pick up a power core at the lower depot and get it to the rooftop receiver in 30 seconds. Take the stairs or use the Starter Suit’s launch pad to get there.
 
 Automated tests passed for both routes, timeouts, retries, and launching Solo Showdown and Suit Riot. The build is in private testing; there’s no public release yet.
+
+## Dev Update #6: Human-first matchmaking (v0.9)
+
+Suit Riot and Core Run now have separate queues in the private prototype. They look for another player first, then start against a labeled bot if nobody joins. The bot adjusts between rounds or rematches, and a late arrival never replaces it mid-match. Solo Showdown stays solo.
+
+Two automated game clients on the same machine verified a Suit Riot result, a Core Run delivery, and rematches. Queue isolation and bot fallback also passed. Human playtesting and browser matchmaking are still ahead; this is not a public online release.
