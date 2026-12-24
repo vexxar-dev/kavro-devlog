@@ -86,3 +86,11 @@ The hourly shop shows three Common suits, one guaranteed Rare, and one Featured 
 The private browser build now lets players create an account, sign in, and join Suit Riot Duel. In an automated Chromium test, two signed-in clients joined the same match and saw the same launch-pad action. Signed-out clients couldn't join.
 
 Only the owner can turn on maintenance. The private test confirmed that it blocked new player joins while on and let players join again when off. The test dropped some game updates; a full browser match and itch.io compatibility haven't been verified yet. This isn't a public release.
+
+## Dev Update #14: Five Modes in the Private Web Playtest (v0.18)
+
+The private browser playtest is running on our server. Players now log in or sign up before entering any mode or using the hourly shop. Suit Credits and purchases are saved to your account, and the owner has a separate panel for grants and maintenance.
+
+All five modes opened in automated browser tests, and two signed-in clients completed a Suit Riot Duel. Starter and Dash are still the playable suits; purchased suits are collection-only in this build.
+
+The first hands-on playtest surfaced slow loading and rough performance. We’re working on both and giving the shop cards a cleaner layout. The game isn’t public yet, and we haven’t verified it in the itch.io embed.
