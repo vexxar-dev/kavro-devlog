@@ -94,3 +94,11 @@ The private browser playtest is running on our server. Players now log in or sig
 All five modes opened in automated browser tests, and two signed-in clients completed a Suit Riot Duel. Starter and Dash are still the playable suits; purchased suits are collection-only in this build.
 
 The first hands-on playtest surfaced slow loading and rough performance. We’re working on both and giving the shop cards a cleaner layout. The game isn’t public yet, and we haven’t verified it in the itch.io embed.
+
+## Dev Update #15: Faster Loading and a New Suit Shop (v0.19)
+
+All five shop slots now roll for rarity every hour. There are no guaranteed slots or duplicate suits, and everyone sees the same lineup. In 100,000 simulated rotations, each hour had at least one Legendary 36.7% of the time and at least one Mythic 10.4% of the time. The shop also has clearer cards for each suit’s power and price.
+
+In a small cloud Chromium benchmark, the first engine download dropped from 32 MB to 9.6 MB. The cold-start timing dropped from about 22 seconds to 11 seconds in that setup. Those numbers aren’t a Safari or itch.io benchmark.
+
+v0.19 is running on the private playtest server, and its sign-in page opened over HTTPS in Safari. In-match lag is not fixed, and the itch.io embed and its server connection are still unverified.
