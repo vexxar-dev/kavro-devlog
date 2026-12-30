@@ -110,3 +110,13 @@ KAVRO's private itch.io beta is connected to our game server. We can now roll ou
 Chapter 1 Season 1 introduces a redesigned Play menu, a separate Suit Shop and a Locker Room with all 14 suit previews, rarity, powers, season of introduction and named saved sets. Starter and Dash remain free; the other suits are collection-only for now.
 
 A full Suit Riot Duel against a bot was completed inside itch.io in Chrome. The rematch reset successfully and the account received the match reward. We're still testing multiplayer with real players and working on smoother controls, in-match performance and visual quality. The beta remains private.
+
+## Dev Update #17: All Suit Riot Powers Are Playable
+
+All 14 suits now have distinct playable powers and appearances in Suit Riot Duel, Teams and Free-for-All. Starter and Dash remain free; the other suits can be earned through the hourly shop. Solo Showdown and Core Run still use Starter.
+
+The Locker Room now has a direct Equip button and developer-named collections alongside Chapter 1 Season 1. Your equipped suit is saved to your account and used when joining a Riot match. Changes to your Locker do not interrupt a match or reset its active cooldowns.
+
+Controlled tests verified all 14 abilities and their cooldowns. Two test browser clients also saw the same equipped suits and overlapping powers. The update is deployed to the existing private beta; public testing has not started.
+
+We've added input fixes, adjustable aim sensitivity and independent 3D graphics settings. Performance and visual polish are still in progress; we haven't established a sustained 40–60 FPS on hardware yet.
