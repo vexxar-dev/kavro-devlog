@@ -102,3 +102,11 @@ All five shop slots now roll for rarity every hour. There are no guaranteed slot
 In a small cloud Chromium benchmark, the first engine download dropped from 32 MB to 9.6 MB. The cold-start timing dropped from about 22 seconds to 11 seconds in that setup. Those numbers aren’t a Safari or itch.io benchmark.
 
 v0.19 is running on the private playtest server, and its sign-in page opened over HTTPS in Safari. In-match lag is not fixed, and the itch.io embed and its server connection are still unverified.
+
+## Dev Update #16: Chapter 1 Season 1 and Private Browser Beta
+
+KAVRO's private itch.io beta is connected to our game server. We can now roll out server-hosted updates without replacing the itch.io upload. The game also checks for future updates and refreshes at the menu when it is safe to do so.
+
+Chapter 1 Season 1 introduces a redesigned Play menu, a separate Suit Shop and a Locker Room with all 14 suit previews, rarity, powers, season of introduction and named saved sets. Starter and Dash remain free; the other suits are collection-only for now.
+
+A full Suit Riot Duel against a bot was completed inside itch.io in Chrome. The rematch reset successfully and the account received the match reward. We're still testing multiplayer with real players and working on smoother controls, in-match performance and visual quality. The beta remains private.
