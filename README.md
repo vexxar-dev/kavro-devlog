@@ -136,3 +136,11 @@ KAVRO now starts with an optimized graphics profile. Graphics quality, mouse sen
 Aegis has refined armor, and building façades, cover and neon edges have received another visual pass. In repeated software-rendered Chromium tests, median frame time improved from 160.3 ms to 151.8 ms, and the 95th-percentile frame time improved from 234.5 ms to 195.4 ms. Individual runs varied; these aren't proof of sustained 40–60 FPS on players' hardware.
 
 Browser tests covered Settings, saved preferences, pointer capture, Suit Riot Duel and Solo Showdown. All 14 Suit Riot powers passed automated regression checks. This update is deployed to the existing private beta, with real-device playtesting still ahead.
+
+## Dev Update #20: Adaptive Graphics
+
+Optimized graphics now adjust automatically to each device using actual rendered-frame timing. Five quality levels let the game gradually increase visual clarity when frame pacing is stable, and reduce detail when performance slows down for a sustained period. Stable settings are remembered on the device for up to seven days. Manual graphics choices remain available in Settings.
+
+Automated fast and slow timing tests verified the quality changes and recovery behavior. A browser Duel also verified automatic quality reduction and saved Settings. Real-device testing is still needed to establish sustained frame rates and how quickly the game reaches its highest detail level.
+
+The Adaptive update is deployed to the existing private browser beta. No gameplay or account changes were made. This is not a public release.
