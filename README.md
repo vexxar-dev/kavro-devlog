@@ -128,3 +128,11 @@ The private beta now has more detailed illuminated building façades, rooftop mu
 In matched software-rendered Chromium tests at the same render scale, draw calls fell from 178 to 128 and median frame time improved from 183 ms to 167 ms. However, the slowest frames took longer, so we are testing the new visuals on real hardware before claiming smoother gameplay.
 
 All 14 Suit Riot powers passed controlled checks again, and browser tests covered login, equipping, aiming, shooting, jumping and navigation. The Foundry update is running in the existing private beta. The game is not yet available publicly.
+
+## Dev Update #19: Visual Clarity and Graphics Settings
+
+KAVRO now starts with an optimized graphics profile. Graphics quality, mouse sensitivity and optional FPS display are available in Settings instead of extra labels and graphics shortcuts during matches.
+
+Aegis has refined armor, and building façades, cover and neon edges have received another visual pass. In repeated software-rendered Chromium tests, median frame time improved from 160.3 ms to 151.8 ms, and the 95th-percentile frame time improved from 234.5 ms to 195.4 ms. Individual runs varied; these aren't proof of sustained 40–60 FPS on players' hardware.
+
+Browser tests covered Settings, saved preferences, pointer capture, Suit Riot Duel and Solo Showdown. All 14 Suit Riot powers passed automated regression checks. This update is deployed to the existing private beta, with real-device playtesting still ahead.
