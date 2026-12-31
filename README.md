@@ -120,3 +120,11 @@ The Locker Room now has a direct Equip button and developer-named collections al
 Controlled tests verified all 14 abilities and their cooldowns. Two test browser clients also saw the same equipped suits and overlapping powers. The update is deployed to the existing private beta; public testing has not started.
 
 We've added input fixes, adjustable aim sensitivity and independent 3D graphics settings. Performance and visual polish are still in progress; we haven't established a sustained 40–60 FPS on hardware yet.
+
+## Dev Update #18: Foundry Graphics Pass
+
+The private beta now has more detailed illuminated building façades, rooftop murals, industrial cover, painted road reflections and refined suit finishes. Season labels now read Chapter 1, Season 1.
+
+In matched software-rendered Chromium tests at the same render scale, draw calls fell from 178 to 128 and median frame time improved from 183 ms to 167 ms. However, the slowest frames took longer, so we are testing the new visuals on real hardware before claiming smoother gameplay.
+
+All 14 Suit Riot powers passed controlled checks again, and browser tests covered login, equipping, aiming, shooting, jumping and navigation. The Foundry update is running in the existing private beta. The game is not yet available publicly.
